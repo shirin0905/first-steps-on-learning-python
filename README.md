@@ -1,5 +1,6 @@
 # My First Steps on Python Learning
 Trying just to learn, not acting as professional
+
 Hello!
 
 I am currently learning Python and building small projects to improve my skillls
