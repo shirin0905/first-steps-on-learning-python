@@ -1,0 +1,3 @@
+name=Shirin
+
+print(name)
